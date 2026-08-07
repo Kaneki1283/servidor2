@@ -1,0 +1,46 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 8972,
+      "minecraft:walk_one_cm": 10722,
+      "minecraft:leave_game": 1,
+      "minecraft:mob_kills": 1,
+      "minecraft:walk_under_water_one_cm": 294,
+      "minecraft:damage_taken": 220,
+      "minecraft:damage_dealt": 299,
+      "minecraft:play_time": 8972,
+      "minecraft:jump": 151,
+      "minecraft:time_since_death": 8972,
+      "minecraft:drop": 1,
+      "minecraft:sprint_one_cm": 15565,
+      "minecraft:open_chest": 2,
+      "minecraft:fall_one_cm": 3260,
+      "minecraft:swim_one_cm": 2552,
+      "minecraft:total_world_time": 8972,
+      "minecraft:fly_one_cm": 28014,
+      "minecraft:walk_on_water_one_cm": 181,
+      "minecraft:crouch_one_cm": 187,
+      "minecraft:sneak_time": 191
+    },
+    "minecraft:killed": {
+      "minecraft:spider": 1
+    },
+    "minecraft:dropped": {
+      "minecraft:spider_eye": 1
+    },
+    "minecraft:used": {
+      "minecraft:lodestone": 2,
+      "minecraft:oak_log": 6
+    },
+    "minecraft:mined": {
+      "minecraft:short_grass": 1,
+      "minecraft:oak_leaves": 4,
+      "minecraft:oak_log": 10
+    },
+    "minecraft:picked_up": {
+      "minecraft:oak_log": 10,
+      "minecraft:spider_eye": 1
+    }
+  },
+  "DataVersion": 4903
+}

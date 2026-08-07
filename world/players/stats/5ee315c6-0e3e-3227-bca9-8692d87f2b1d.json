@@ -1,0 +1,55 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 2,
+      "minecraft:time_since_rest": 6000,
+      "minecraft:walk_one_cm": 10447,
+      "minecraft:walk_under_water_one_cm": 477,
+      "minecraft:play_time": 6000,
+      "minecraft:jump": 61,
+      "minecraft:time_since_death": 6000,
+      "minecraft:drop": 3,
+      "minecraft:sprint_one_cm": 17602,
+      "minecraft:fall_one_cm": 225,
+      "minecraft:swim_one_cm": 2025,
+      "minecraft:total_world_time": 6000,
+      "minecraft:fly_one_cm": 2720,
+      "minecraft:walk_on_water_one_cm": 3082,
+      "minecraft:crouch_one_cm": 793,
+      "minecraft:sneak_time": 192
+    },
+    "minecraft:dropped": {
+      "minecraft:wooden_axe": 1,
+      "minecraft:wooden_sword": 1,
+      "minecraft:wooden_pickaxe": 1
+    },
+    "minecraft:used": {
+      "minecraft:stone_axe": 1,
+      "minecraft:wooden_axe": 1,
+      "minecraft:crafting_table": 2,
+      "minecraft:wooden_pickaxe": 8
+    },
+    "minecraft:mined": {
+      "minecraft:crafting_table": 2,
+      "minecraft:oak_log": 5,
+      "minecraft:stone": 8
+    },
+    "minecraft:picked_up": {
+      "minecraft:oak_log": 5,
+      "minecraft:cobblestone": 8,
+      "minecraft:crafting_table": 2
+    },
+    "minecraft:crafted": {
+      "minecraft:stick": 12,
+      "minecraft:stone_sword": 1,
+      "minecraft:wooden_axe": 1,
+      "minecraft:wooden_pickaxe": 1,
+      "minecraft:stone_axe": 1,
+      "minecraft:oak_planks": 20,
+      "minecraft:wooden_sword": 1,
+      "minecraft:stone_pickaxe": 1,
+      "minecraft:crafting_table": 1
+    }
+  },
+  "DataVersion": 4903
+}

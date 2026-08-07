@@ -1,0 +1,177 @@
+[00:01:46] [Async Chat Thread - #117/INFO]: [Not Secure] <Garciazzk> ou, ficaria massa um journeys map sem reseta nossas coisas
+[00:02:03] [Thread-3/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[00:02:05] [Async Chat Thread - #117/INFO]: [Not Secure] <K4nek1__> usar o lunar client
+[00:02:20] [Async Chat Thread - #117/INFO]: [Not Secure] <Garciazzk> ok
+[00:03:25] [Async Chat Thread - #119/INFO]: [Not Secure] <Garciazzk> flw vo vaza
+[00:03:26] [Thread-3/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:60643, peerAddr=131.72.84.42:60693, claimAddress=69.9.181.2:43784, claimToken=[44, 0, 103, -109, -71, -35, -26, -20, -29, -125, 72, 84, 42, -19, 21, -125, -32, -76, 94, -85, 8, 106, 117, 32, -50, 0, 0, 0, 0, 0, 39, 112, -49, 0, 0, 0, 0, 0, 100, -12, 3, 0, 0, 0, 0, 0, 67, -85, -26, 122, 62, -85, 8, 0, 0, 0, 0, 20, 0, 0, 0, 0, 0, 0, 0, 1, 0, 5, 0, 33, 32, 0, -120, 6, 25, 119, 105, 108, 108, 115, 45, 115, 104, 111, 119, 103, 105, 114, 108, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 99, -35, 1, 47, 107, -75, 124, -63, 28, 7, -5, -91, 48, 36, 60, 27, -55, 83, 90], tunnelServerId=0, tunnelId=4434918, dataCenterId=20, portOffset=0}
+[00:03:26] [Thread-3/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[00:03:26] [Thread-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /69.9.181.2:43784 to claim client
+[00:03:26] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[00:03:26] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[00:03:26] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[00:03:26] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[00:03:26] [nioEventLoopGroup-2-2/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[00:03:26] [Netty Epoll IO #3/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /131.72.84.42:60693
+[00:03:26] [Netty Epoll IO #3/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[00:03:26] [nioEventLoopGroup-2-1/WARN]: [gg.playit.minecraft.PlayitTcpTunnel] failed to send data to tunnel
+[00:03:26] [Thread-3/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:60643, peerAddr=131.72.84.42:61432, claimAddress=69.9.181.2:43784, claimToken=[44, 0, 104, -109, -71, -35, -26, -20, -29, -125, 72, 84, 42, -17, -8, -12, -97, -84, -106, -85, 8, 106, 117, 32, -50, 0, 0, 0, 0, 0, 39, 112, -49, 0, 0, 0, 0, 0, 100, -12, 3, 0, 0, 0, 0, 0, 67, -85, -26, -8, 117, -85, 8, 0, 0, 0, 0, 20, 0, 0, 0, 0, 0, 0, 0, 1, 0, 3, 0, 34, 33, 0, -120, 6, 26, 119, 105, 108, 108, 115, 45, 115, 104, 111, 119, 103, 105, 114, 108, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 46, -20, -29, 2, 4, 79, 47, 29, 94, 21, -95, 52, 17, -18, -125, 93, -112, 9, 67, 0], tunnelServerId=0, tunnelId=4434918, dataCenterId=20, portOffset=0}
+[00:03:26] [Thread-3/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[00:03:26] [Thread-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /69.9.181.2:43784 to claim client
+[00:03:26] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[00:03:26] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[00:03:26] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[00:03:26] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[00:03:26] [nioEventLoopGroup-2-4/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[00:03:26] [Netty Epoll IO #0/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /131.72.84.42:61432
+[00:03:26] [Netty Epoll IO #0/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[00:03:26] [User Authenticator #45/INFO]: UUID of player luizmagi is 3106285f-50eb-3324-8126-2e3d8324cf4d
+[00:03:33] [Thread-3/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:60643, peerAddr=131.72.84.42:61190, claimAddress=69.9.181.2:43784, claimToken=[44, 0, 103, -109, -71, -35, -26, -20, -29, -125, 72, 84, 42, -17, 6, 37, -69, -74, 36, -85, 8, 106, 117, 32, -43, 0, 0, 0, 0, 0, 39, 112, -49, 0, 0, 0, 0, 0, 100, -12, 3, 0, 0, 0, 0, 0, 67, -85, -26, 112, 4, -85, 8, 0, 0, 0, 0, 20, 0, 0, 0, 0, 0, 0, 0, 1, 0, 2, 0, 33, 32, 0, -120, 6, 25, 119, 105, 108, 108, 115, 45, 115, 104, 111, 119, 103, 105, 114, 108, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 99, -35, 1, -16, -61, -75, -58, 10, 82, -90, -47, 66, 78, -102, 42, 39, 51, 93, -124], tunnelServerId=0, tunnelId=4434918, dataCenterId=20, portOffset=0}
+[00:03:33] [Thread-3/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[00:03:33] [Thread-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /69.9.181.2:43784 to claim client
+[00:03:33] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[00:03:33] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[00:03:33] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[00:03:33] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[00:03:33] [nioEventLoopGroup-2-2/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[00:03:33] [Netty Epoll IO #1/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /131.72.84.42:61190
+[00:03:33] [Netty Epoll IO #1/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[00:03:37] [nioEventLoopGroup-2-1/WARN]: [gg.playit.minecraft.PlayitTcpTunnel] failed to send data to tunnel
+[00:03:37] [Server thread/INFO]: Garciazzk lost connection: Disconnected
+[00:03:37] [Server thread/INFO]: Garciazzk left the game
+[00:03:37] [Thread-3/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:60643, peerAddr=179.111.169.17:49747, claimAddress=69.9.181.2:43784, claimToken=[44, 0, 103, -109, -71, -35, -26, -20, -29, -77, 111, -87, 17, -62, 83, 14, -122, 4, 38, -85, 8, 106, 117, 32, -39, 0, 0, 0, 0, 0, 39, 112, -49, 0, 0, 0, 0, 0, 100, -12, 3, 0, 0, 0, 0, 0, 67, -85, -26, -111, 6, -85, 8, 0, 0, 0, 0, 20, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 33, 32, 0, -120, 6, 25, 119, 105, 108, 108, 115, 45, 115, 104, 111, 119, 103, 105, 114, 108, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 99, -35, 1, 43, 122, 104, 5, 69, 106, -54, -51, 57, -99, 36, 92, -33, 58, -128, -104], tunnelServerId=0, tunnelId=4434918, dataCenterId=20, portOffset=0}
+[00:03:37] [Thread-3/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[00:03:37] [Thread-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /69.9.181.2:43784 to claim client
+[00:03:37] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[00:03:37] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[00:03:37] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[00:03:37] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[00:03:37] [nioEventLoopGroup-2-4/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[00:03:37] [Netty Epoll IO #2/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /179.111.169.17:49747
+[00:03:37] [Netty Epoll IO #2/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[00:03:42] [Server thread/INFO]: luizmagi (3106285f-50eb-3324-8126-2e3d8324cf4d) lost connection: Timed out
+[00:03:53] [Server thread/INFO]: K4nek1__ issued server command: /gamemode spectator
+[00:03:53] [Server thread/INFO]: [K4nek1__: Set own game mode to Spectator Mode]
+[00:03:55] [Server thread/WARN]: K4nek1__ moved too quickly! 1.035393513633096,-5.967223062287218,-8.05445006462378
+[00:04:02] [Thread-3/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:60643, peerAddr=131.72.84.42:60567, claimAddress=69.9.181.2:43784, claimToken=[44, 0, 104, -109, -71, -35, -26, -20, -29, -125, 72, 84, 42, -20, -105, 96, 47, 87, 31, -85, 8, 106, 117, 32, -14, 0, 0, 0, 0, 0, 39, 112, -49, 0, 0, 0, 0, 0, 100, -12, 3, 0, 0, 0, 0, 0, 67, -85, -26, -106, -2, -85, 8, 0, 0, 0, 0, 20, 0, 0, 0, 0, 0, 0, 0, 1, 0, 4, 0, 34, 33, 0, -120, 6, 26, 119, 105, 108, 108, 115, 45, 115, 104, 111, 119, 103, 105, 114, 108, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 46, -20, -29, 2, 112, 115, 36, 20, 69, 97, -40, -49, -66, 51, -101, -46, -90, 45, 104, 109], tunnelServerId=0, tunnelId=4434918, dataCenterId=20, portOffset=0}
+[00:04:14] [Thread-3/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:60643, peerAddr=131.72.84.42:60759, claimAddress=69.9.181.2:43784, claimToken=[44, 0, 103, -109, -71, -35, -26, -20, -29, -125, 72, 84, 42, -19, 87, -36, 115, -42, -27, -85, 8, 106, 117, 32, -2, 0, 0, 0, 0, 0, 39, 112, -49, 0, 0, 0, 0, 0, 100, -12, 3, 0, 0, 0, 0, 0, 67, -85, -26, -17, -59, -85, 8, 0, 0, 0, 0, 20, 0, 0, 0, 0, 0, 0, 0, 1, 0, 5, 0, 33, 32, 0, -120, 6, 25, 119, 105, 108, 108, 115, 45, 115, 104, 111, 119, 103, 105, 114, 108, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 99, -35, 1, -75, -46, 111, 101, 95, 58, 101, 109, -79, -34, -23, -68, -33, 56, 106, 118], tunnelServerId=0, tunnelId=4434918, dataCenterId=20, portOffset=0}
+[00:04:14] [Thread-3/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[00:04:14] [Thread-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /69.9.181.2:43784 to claim client
+[00:04:14] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[00:04:14] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[00:04:14] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[00:04:14] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[00:04:14] [nioEventLoopGroup-2-2/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[00:04:14] [Netty Epoll IO #3/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /131.72.84.42:60759
+[00:04:14] [Netty Epoll IO #3/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[00:04:15] [Thread-3/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:60643, peerAddr=131.72.84.42:61064, claimAddress=69.9.181.2:43784, claimToken=[44, 0, 104, -109, -71, -35, -26, -20, -29, -125, 72, 84, 42, -18, -120, 78, 127, -112, 11, -85, 8, 106, 117, 32, -1, 0, 0, 0, 0, 0, 39, 112, -49, 0, 0, 0, 0, 0, 100, -12, 3, 0, 0, 0, 0, 0, 67, -85, -26, 26, -22, -85, 8, 0, 0, 0, 0, 20, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 34, 33, 0, -120, 6, 26, 119, 105, 108, 108, 115, 45, 115, 104, 111, 119, 103, 105, 114, 108, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 46, -20, -29, 2, 45, 92, -68, -45, -43, 27, 34, 111, -100, 22, 38, 119, 81, 70, 103, -46], tunnelServerId=0, tunnelId=4434918, dataCenterId=20, portOffset=0}
+[00:04:23] [Server thread/INFO]: K4nek1__ issued server command: /gamemode survival
+[00:04:23] [Server thread/INFO]: [K4nek1__: Set own game mode to Survival Mode]
+[00:04:34] [Thread-3/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:60643, peerAddr=131.72.84.42:60542, claimAddress=69.9.181.2:43784, claimToken=[44, 0, 104, -109, -71, -35, -26, -20, -29, -125, 72, 84, 42, -20, 126, -116, 18, -46, -20, -85, 8, 106, 117, 33, 18, 0, 0, 0, 0, 0, 39, 112, -49, 0, 0, 0, 0, 0, 100, -12, 3, 0, 0, 0, 0, 0, 67, -85, -26, 124, -53, -85, 8, 0, 0, 0, 0, 20, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 34, 33, 0, -120, 6, 26, 119, 105, 108, 108, 115, 45, 115, 104, 111, 119, 103, 105, 114, 108, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 46, -20, -29, 2, -44, -32, -13, 80, 89, -75, -38, -63, -63, 13, 67, -30, 109, -59, 120, -52], tunnelServerId=0, tunnelId=4434918, dataCenterId=20, portOffset=0}
+[00:04:34] [Thread-3/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[00:04:34] [Thread-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /69.9.181.2:43784 to claim client
+[00:04:34] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[00:04:34] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[00:04:34] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[00:04:34] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[00:04:34] [nioEventLoopGroup-2-4/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[00:04:34] [Netty Epoll IO #0/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /131.72.84.42:60542
+[00:04:34] [Netty Epoll IO #0/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[00:04:34] [User Authenticator #46/INFO]: UUID of player luizmagi is 3106285f-50eb-3324-8126-2e3d8324cf4d
+[00:04:35] [Server thread/INFO]: luizmagi joined the game
+[00:04:35] [Server thread/INFO]: luizmagi[/131.72.84.42:60542] logged in with entity id 202553 at ([minecraft:overworld]4011.5899990034027, 64.0, 9982.210317638746)
+[00:05:17] [Thread-3/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:60643, peerAddr=200.103.253.221:51092, claimAddress=69.9.181.2:43784, claimToken=[44, 0, 103, -109, -71, -35, -26, -20, -29, -56, 103, -3, -35, -57, -108, -112, -17, -86, -59, -85, 8, 106, 117, 33, 61, 0, 0, 0, 0, 0, 39, 112, -49, 0, 0, 0, 0, 0, 100, -12, 3, 0, 0, 0, 0, 0, 67, -85, -26, 90, -91, -85, 8, 0, 0, 0, 0, 45, 0, 0, 0, 0, 0, 0, 0, 1, 0, 3, 0, 33, 32, 0, -120, 6, 25, 119, 105, 108, 108, 115, 45, 115, 104, 111, 119, 103, 105, 114, 108, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 99, -35, 1, -64, -7, 48, -111, 123, -115, 59, 88, 114, -82, 118, -12, -13, 15, -60, -47], tunnelServerId=0, tunnelId=4434918, dataCenterId=45, portOffset=0}
+[00:05:17] [Thread-3/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[00:05:17] [Thread-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /69.9.181.2:43784 to claim client
+[00:05:17] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[00:05:17] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[00:05:17] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[00:05:17] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[00:05:17] [nioEventLoopGroup-2-2/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[00:05:17] [Netty Epoll IO #1/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /200.103.253.221:51092
+[00:05:17] [Netty Epoll IO #1/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[00:05:18] [Thread-3/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:60643, peerAddr=200.103.253.221:51095, claimAddress=69.9.181.2:43784, claimToken=[44, 0, 104, -109, -71, -35, -26, -20, -29, -56, 103, -3, -35, -57, -105, -73, -42, -73, -21, -85, 8, 106, 117, 33, 62, 0, 0, 0, 0, 0, 39, 112, -49, 0, 0, 0, 0, 0, 100, -12, 3, 0, 0, 0, 0, 0, 67, -85, -26, -99, -54, -85, 8, 0, 0, 0, 0, 45, 0, 0, 0, 0, 0, 0, 0, 1, 0, 3, 0, 34, 33, 0, -120, 6, 26, 119, 105, 108, 108, 115, 45, 115, 104, 111, 119, 103, 105, 114, 108, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 46, -20, -29, 2, -94, -4, -105, 40, 110, -40, 62, -126, 14, 126, -101, 80, -5, -75, 111, -124], tunnelServerId=0, tunnelId=4434918, dataCenterId=45, portOffset=0}
+[00:05:18] [Thread-3/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[00:05:18] [Thread-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /69.9.181.2:43784 to claim client
+[00:05:18] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[00:05:18] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[00:05:18] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[00:05:18] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[00:05:18] [nioEventLoopGroup-2-4/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[00:05:18] [Netty Epoll IO #2/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /200.103.253.221:51095
+[00:05:18] [Netty Epoll IO #2/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[00:05:18] [User Authenticator #47/INFO]: UUID of player luc4rds is b3ef1d8a-6a6a-350e-81d1-3fc4e09d5fe1
+[00:05:20] [Server thread/INFO]: luc4rds joined the game
+[00:05:20] [Server thread/INFO]: luc4rds[/200.103.253.221:51095] logged in with entity id 203017 at ([minecraft:overworld]-267.471593985376, 68.0, -66.68026470900533)
+[00:05:42] [Async Chat Thread - #121/INFO]: [Not Secure] <luizmagi> opa diego
+[00:05:57] [Async Chat Thread - #121/INFO]: [Not Secure] <K4nek1__> eu to fudido amanha
+[00:06:02] [Async Chat Thread - #121/INFO]: [Not Secure] <luizmagi> pq
+[00:06:03] [Thread-3/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[00:06:04] [Async Chat Thread - #121/INFO]: [Not Secure] <luizmagi> a
+[00:06:06] [Async Chat Thread - #121/INFO]: [Not Secure] <K4nek1__> biologia
+[00:06:13] [Async Chat Thread - #121/INFO]: [Not Secure] <luizmagi> tem tambem de analise
+[00:06:18] [Async Chat Thread - #121/INFO]: [Not Secure] <K4nek1__> analise eu to suave
+[00:06:23] [Async Chat Thread - #121/INFO]: [Not Secure] <K4nek1__> acho q 20 eu tiro
+[00:06:29] [Async Chat Thread - #121/INFO]: [Not Secure] <luizmagi> mas a prova é 50
+[00:06:36] [Async Chat Thread - #121/INFO]: [Not Secure] <K4nek1__> ent por isso msm
+[00:07:39] [Async Chat Thread - #123/INFO]: [Not Secure] <K4nek1__> achei ovelha rosa
+[00:07:51] [Async Chat Thread - #123/INFO]: [Not Secure] <luc4rds> come
+[00:07:58] [Async Chat Thread - #124/INFO]: [Not Secure] <K4nek1__> de qual jeito?
+[00:08:12] [Async Chat Thread - #124/INFO]: [Not Secure] <K4nek1__> zoas kk
+[00:08:14] [Async Chat Thread - #124/INFO]: [Not Secure] <luc4rds> do jeito q tu preferir
+[00:08:17] [Server thread/INFO]: luc4rds issued server command: /a
+[00:08:20] [Async Chat Thread - #124/INFO]: [Not Secure] <luc4rds> a
+[00:08:21] [Async Chat Thread - #124/INFO]: [Not Secure] <K4nek1__> .-.
+[00:09:07] [Server thread/WARN]: luc4rds moved too quickly! 7.9412406915467955,3.1661092609382138,-7.531516396827463
+[00:10:04] [Thread-3/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[00:14:05] [Thread-3/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[00:18:06] [Thread-3/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[00:18:16] [Async Chat Thread - #125/INFO]: [Not Secure] <K4nek1__> vou s[o terminar a farm e vou deligar man
+[00:18:23] [Async Chat Thread - #125/INFO]: [Not Secure] <luizmagi> o servidor?
+[00:18:25] [Async Chat Thread - #125/INFO]: [Not Secure] <K4nek1__> se o mundo fechar ai eu sla
+[00:18:31] [Async Chat Thread - #125/INFO]: [Not Secure] <luizmagi> belez
+[00:18:55] [Async Chat Thread - #125/INFO]: [Not Secure] <luizmagi> por curiosidade
+[00:18:58] [Async Chat Thread - #125/INFO]: [Not Secure] <K4nek1__> oi
+[00:18:59] [Async Chat Thread - #125/INFO]: [Not Secure] <luizmagi> onde é sua base?
+[00:19:05] [Async Chat Thread - #125/INFO]: [Not Secure] <luizmagi> quero deixar um presente lá
+[00:19:23] [Async Chat Thread - #125/INFO]: [Not Secure] <K4nek1__> ai assunto de super heroi te segredos do meu trabalho q eu n posso te contar
+[00:21:01] [Thread-3/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:60643, peerAddr=45.167.145.161:51627, claimAddress=69.9.181.2:43784, claimToken=[44, 0, 103, -109, -71, -35, -26, -20, -29, 45, -89, -111, -95, -55, -85, -91, 117, -110, 122, -85, 8, 106, 117, 36, -19, 0, 0, 0, 0, 0, 39, 112, -49, 0, 0, 0, 0, 0, 100, -12, 3, 0, 0, 0, 0, 0, 67, -85, -26, 98, 90, -85, 8, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 3, 0, 16, 0, 33, 32, 0, -120, 6, 25, 119, 105, 108, 108, 115, 45, 115, 104, 111, 119, 103, 105, 114, 108, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 99, -35, 1, -119, 57, 47, -31, -62, 63, -102, -68, 56, 101, 28, 122, 74, 8, -51, 17], tunnelServerId=0, tunnelId=4434918, dataCenterId=2, portOffset=0}
+[00:21:01] [Thread-3/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[00:21:01] [Thread-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /69.9.181.2:43784 to claim client
+[00:21:01] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[00:21:01] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[00:21:01] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[00:21:01] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[00:21:01] [nioEventLoopGroup-2-2/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[00:21:01] [Netty Epoll IO #3/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /45.167.145.161:51627
+[00:21:01] [Netty Epoll IO #3/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[00:21:02] [Thread-3/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:60643, peerAddr=45.167.145.161:51630, claimAddress=69.9.181.2:43784, claimToken=[44, 0, 104, -109, -71, -35, -26, -20, -29, 45, -89, -111, -95, -55, -82, -94, -11, -85, -116, -85, 8, 106, 117, 36, -18, 0, 0, 0, 0, 0, 39, 112, -49, 0, 0, 0, 0, 0, 100, -12, 3, 0, 0, 0, 0, 0, 67, -85, -26, 82, 107, -85, 8, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 3, 0, 16, 0, 34, 33, 0, -120, 6, 26, 119, 105, 108, 108, 115, 45, 115, 104, 111, 119, 103, 105, 114, 108, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 46, -20, -29, 2, -126, -37, -23, 63, 93, 121, 50, 104, -32, -16, 52, 2, -101, -63, -9, 83], tunnelServerId=0, tunnelId=4434918, dataCenterId=2, portOffset=0}
+[00:21:02] [Thread-3/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[00:21:02] [Thread-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /69.9.181.2:43784 to claim client
+[00:21:02] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[00:21:02] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[00:21:02] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[00:21:02] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[00:21:02] [nioEventLoopGroup-2-4/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[00:21:02] [Netty Epoll IO #0/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /45.167.145.161:51630
+[00:21:02] [Netty Epoll IO #0/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[00:21:03] [User Authenticator #48/INFO]: UUID of player Aquiles_58 is 5ee315c6-0e3e-3227-bca9-8692d87f2b1d
+[00:21:04] [Server thread/INFO]: Aquiles_58 joined the game
+[00:21:04] [Server thread/INFO]: Aquiles_58[/45.167.145.161:51630] logged in with entity id 210783 at ([minecraft:overworld]7.5, 73.0, 8.5)
+[00:21:12] [Async Chat Thread - #127/INFO]: [Not Secure] <K4nek1__> esse ai e novo
+[00:21:21] [Async Chat Thread - #127/INFO]: [Not Secure] <luizmagi> talvez
+[00:22:09] [Thread-3/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[00:23:35] [Server thread/INFO]: luc4rds issued server command: /tell Aquiles_58 -240 -90
+[00:24:04] [Async Chat Thread - #130/INFO]: [Not Secure] <luizmagi> 10027 12 -10001
+[00:24:09] [Async Chat Thread - #130/INFO]: [Not Secure] <K4nek1__> .-.
+[00:24:13] [Async Chat Thread - #130/INFO]: [Not Secure] <luizmagi> vix
+[00:24:16] [Async Chat Thread - #130/INFO]: [Not Secure] <luizmagi> não foi no tell
+[00:24:18] [Async Chat Thread - #130/INFO]: [Not Secure] <luizmagi> ignora
+[00:24:32] [Async Chat Thread - #130/INFO]: [Not Secure] <K4nek1__> rlx msm se fosse no tell eu sei onde e
+[00:24:38] [Async Chat Thread - #130/INFO]: [Not Secure] <luizmagi> ...
+[00:24:40] [Server thread/INFO]: Aquiles_58 has made the advancement [Stone Age]
+[00:24:41] [Async Chat Thread - #130/INFO]: [Not Secure] <K4nek1__> da pra ver no prompt do git
+[00:24:53] [Async Chat Thread - #130/INFO]: [Not Secure] <K4nek1__> so q eu n vou falar pra ngm
+[00:24:56] [Async Chat Thread - #130/INFO]: [Not Secure] <K4nek1__> nem vou usar
+[00:25:20] [Async Chat Thread - #130/INFO]: [Not Secure] <K4nek1__> se tiver anoitecendo ngm dormew
+[00:25:22] [Server thread/INFO]: Aquiles_58 has made the advancement [Getting an Upgrade]
+[00:26:10] [Thread-3/INFO]: [gg.playit.control.ChannelSetup] send keep alive
